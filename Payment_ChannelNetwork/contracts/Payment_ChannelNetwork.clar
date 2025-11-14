@@ -139,7 +139,6 @@
         (ok channel-id)
     )
 )
-
 ;; Deposit additional funds into existing channel
 (define-public (deposit-to-channel (channel-id uint) (amount uint) (current-timestamp uint))
     (let
