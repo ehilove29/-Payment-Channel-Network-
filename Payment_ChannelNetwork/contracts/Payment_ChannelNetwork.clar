@@ -264,7 +264,6 @@
         (ok true)
     )
 )
-
 ;; Force close after timeout (if no activity)
 (define-public (force-close-expired (channel-id uint))
     (let
