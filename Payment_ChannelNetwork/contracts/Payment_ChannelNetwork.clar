@@ -101,7 +101,6 @@
 )
 
 ;; Public Functions
-
 ;; Open a new payment channel
 (define-public (open-channel (receiver principal) (deposit uint) (duration uint) (current-timestamp uint))
     (let
