@@ -196,7 +196,6 @@
         (ok true)
     )
 )
-
 ;; Initiate dispute for uncooperative close
 (define-public (initiate-dispute (channel-id uint) (final-balance-sender uint) (final-balance-receiver uint) (nonce uint) (current-timestamp uint))
     (let
