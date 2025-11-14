@@ -293,7 +293,6 @@
         (ok true)
     )
 )
-
 ;; Extend channel timeout (both parties must agree)
 (define-public (extend-timeout (channel-id uint) (additional-time uint))
     (let
