@@ -225,7 +225,6 @@
         (ok true)
     )
 )
-
 ;; Finalize dispute after timeout
 (define-public (finalize-dispute (channel-id uint) (current-timestamp uint))
     (let
