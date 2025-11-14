@@ -163,7 +163,6 @@
         (ok true)
     )
 )
-
 ;; Cooperative close - both parties agree on final balances
 (define-public (cooperative-close (channel-id uint) (final-balance-sender uint) (final-balance-receiver uint) (nonce uint))
     (let
